@@ -1,0 +1,577 @@
+{
+  "total_pages": 75,
+  "headings": [
+    [
+      "LỜI CẢM ƠN",
+      2
+    ],
+    [
+      "BẢNG PHÂN CÔNG CÔNG VIỆC NHÓM",
+      3
+    ],
+    [
+      "LỊCH LÀM VIỆC NHÓM TRONG 10 TUẦN",
+      4
+    ],
+    [
+      "MỤC LỤC",
+      5
+    ],
+    [
+      "LỜI CẢM ƠN\ti",
+      5
+    ],
+    [
+      "BẢNG PHÂN CÔNG CÔNG VIỆC NHÓM\tii",
+      5
+    ],
+    [
+      "LỊCH LÀM VIỆC NHÓM TRONG 10 TUẦN\tiii",
+      5
+    ],
+    [
+      "MỤC LỤC\tiv",
+      5
+    ],
+    [
+      "DANH MỤC HÌNH ẢNH\tvi",
+      5
+    ],
+    [
+      "DANH MỤC BẢNG BIỂU\tvii",
+      5
+    ],
+    [
+      "CHƯƠNG 1. GIỚI THIỆU ĐỀ TÀI\t1",
+      5
+    ],
+    [
+      "CHƯƠNG 2. CƠ SỞ LÝ THUYẾT VÀ PHƯƠNG PHÁP NGHIÊN CỨU\t14",
+      5
+    ],
+    [
+      "CHƯƠNG 3. XÂY DỰNG ỨNG DỤNG, THỰC NGHIỆM VÀ TRỰC QUAN HÓA DỮ LIỆU\t35",
+      6
+    ],
+    [
+      "CHƯƠNG 4. KẾT LUẬN VÀ ĐỊNH HƯỚNG PHÁT TRIỂN\t71",
+      6
+    ],
+    [
+      "TÀI LIỆU THAM KHẢO\t75",
+      6
+    ],
+    [
+      "PHỤ LỤC\t77",
+      6
+    ],
+    [
+      "Phụ lục A: Cấu trúc mã nguồn và hướng dẫn chạy hệ thống\t77",
+      6
+    ],
+    [
+      "Phụ lục B: Toàn văn mã nguồn bộ adapter Java ProjectLocalFileSystem.java\t79",
+      6
+    ],
+    [
+      "Phụ lục C: Bảng kết quả sai số chi tiết theo 22 quận/huyện trên tập Test\t80",
+      6
+    ],
+    [
+      "Phụ lục D: Bảng nhật ký kiểm chứng mẫu chất lượng dữ liệu 5 đợt (Review Audit Log)\t81",
+      6
+    ],
+    [
+      "DANH MỤC HÌNH ẢNH",
+      7
+    ],
+    [
+      "DANH MỤC BẢNG BIỂU",
+      8
+    ],
+    [
+      "DANH MỤC CÁC KÝ HIỆU VÀ CHỮ VIẾT TẮT",
+      9
+    ],
+    [
+      "CHƯƠNG 1. GIỚI THIỆU ĐỀ TÀI",
+      10
+    ],
+    [
+      "1.1 Bối cảnh và lý do chọn đề tài",
+      10
+    ],
+    [
+      "1.1.1 Thực trạng thị trường nhà ở TP.HCM và sự bùng nổ của tin đăng trực tuyến",
+      10
+    ],
+    [
+      "1.1.2 Bản chất dữ liệu lớn: Phân tích 4V gắn liền với tập dữ liệu 3,5 triệu dòng",
+      10
+    ],
+    [
+      "1.1.3 Thách thức về chất lượng tin đăng: Hiện tượng tin rác, trùng lặp và giá ảo trả trước",
+      11
+    ],
+    [
+      "1.2 Mục tiêu và giá trị của đề tài",
+      12
+    ],
+    [
+      "1.2.1 Mục tiêu xử lý dữ liệu lớn bằng Apache Spark",
+      12
+    ],
+    [
+      "1.2.2 Mục tiêu xây dựng mô hình hồi quy và đánh giá khách quan",
+      13
+    ],
+    [
+      "1.2.3 Mục tiêu phát triển ứng dụng web và công cụ tài chính cá nhân",
+      13
+    ],
+    [
+      "1.2.4 Đối tượng thụ hưởng và tiêu chí đánh giá thành công (KPIs)",
+      13
+    ],
+    [
+      "1.3 Tổng quan các công trình nghiên cứu liên quan (Literature Review)",
+      14
+    ],
+    [
+      "1.3.1 Các mô hình định giá tự động (AVM) trên thế giới",
+      14
+    ],
+    [
+      "1.3.2 Các nghiên cứu về ước tính giá nhà tại Việt Nam và khoảng trống nghiên cứu",
+      15
+    ],
+    [
+      "1.4 Phạm vi và đối tượng nghiên cứu",
+      15
+    ],
+    [
+      "1.4.1 Loại hình nhà ở nghiên cứu: Nhà riêng và Căn hộ chung cư",
+      15
+    ],
+    [
+      "1.4.2 Phạm vi không gian: 22 địa bàn TP.HCM lịch sử",
+      16
+    ],
+    [
+      "1.4.3 Khung thời gian và bản chất của biến giá rao bán (Asking Price)",
+      16
+    ],
+    [
+      "1.4.4 Phạm vi công nghệ và môi trường thực thi Spark Local Mode trên Windows",
+      17
+    ],
+    [
+      "1.5 Phương pháp nghiên cứu và cấu trúc báo cáo",
+      17
+    ],
+    [
+      "1.5.1 Chu trình nghiên cứu 6 bước thực nghiệm khoa học",
+      17
+    ],
+    [
+      "1.5.2 Bố cục của báo cáo đồ án",
+      18
+    ],
+    [
+      "CHƯƠNG 2. CƠ SỞ LÝ THUYẾT VÀ PHƯƠNG PHÁP NGHIÊN CỨU",
+      20
+    ],
+    [
+      "2.1 Tổng quan về Hệ sinh thái Apache Spark",
+      20
+    ],
+    [
+      "2.1.1 Kiến trúc tính toán phân tán của Apache Spark",
+      20
+    ],
+    [
+      "2.1.2 Cơ chế tính toán trong bộ nhớ (In-memory Computing) và RDD",
+      21
+    ],
+    [
+      "2.1.3 Đồ thị có hướng không chu trình (DAG) và cơ chế Lazy Evaluation",
+      21
+    ],
+    [
+      "2.2 Lưu trữ và xử lý dữ liệu có cấu trúc với Apache Spark",
+      22
+    ],
+    [
+      "2.2.1 Định dạng cột Parquet và nén Snappy",
+      22
+    ],
+    [
+      "2.2.2 Spark SQL, DataFrame và bộ tối ưu hóa Catalyst Optimizer",
+      23
+    ],
+    [
+      "2.3 Tiền xử lý dữ liệu và Pipeline học máy (Spark MLlib)",
+      23
+    ],
+    [
+      "2.3.1 Xử lý dữ liệu thiếu và chuẩn hóa đặc trưng",
+      23
+    ],
+    [
+      "2.3.2 Chia tập dữ liệu theo thời gian (Temporal Split)",
+      25
+    ],
+    [
+      "2.4 Các phương pháp hồi quy được sử dụng",
+      25
+    ],
+    [
+      "2.4.1 Mô hình Baseline trung vị theo nhóm",
+      25
+    ],
+    [
+      "2.4.2 Hồi quy tuyến tính có điều chuẩn L2 (Ridge Regression)",
+      26
+    ],
+    [
+      "2.4.3 Rừng ngẫu nhiên (Random Forest Regressor)",
+      27
+    ],
+    [
+      "2.4.4 Cây tăng cường độ dốc (Gradient-Boosted Trees - GBT)",
+      27
+    ],
+    [
+      "2.5 Đánh giá và diễn giải kết quả",
+      28
+    ],
+    [
+      "2.5.1 Các độ đo sai số tiền tệ: MAE, RMSE, R²",
+      28
+    ],
+    [
+      "2.5.2 Sai số phần trăm: MAPE và Median APE",
+      28
+    ],
+    [
+      "2.5.3 Dải tham khảo hiệu chỉnh sai số (Calibration Range)",
+      29
+    ],
+    [
+      "2.6 Nền tảng ứng dụng web và công thức tài chính mua nhà",
+      30
+    ],
+    [
+      "2.6.1 Nền tảng FastAPI và Next.js",
+      30
+    ],
+    [
+      "2.6.2 Cơ sở toán học cho bài toán Kế hoạch mua nhà",
+      30
+    ],
+    [
+      "CHƯƠNG 3. XÂY DỰNG ỨNG DỤNG, THỰC NGHIỆM VÀ TRỰC QUAN HÓA DỮ LIỆU",
+      33
+    ],
+    [
+      "3.1 Thiết kế hệ thống và kiến trúc luồng dữ liệu",
+      33
+    ],
+    [
+      "3.1.1 Kiến trúc tổng thể hai pha: Ngoại tuyến và Trực tuyến",
+      33
+    ],
+    [
+      "3.1.2 Các tầng lưu trữ dữ liệu Parquet và định dạng trung gian",
+      34
+    ],
+    [
+      "3.2 Khảo sát dữ liệu nguồn và quy trình PySpark ETL",
+      34
+    ],
+    [
+      "3.2.1 Khảo sát dữ liệu gốc `oceanNG`",
+      34
+    ],
+    [
+      "3.2.2 Quy trình ETL 6 tầng lọc và sơ đồ luồng dữ liệu PySpark",
+      36
+    ],
+    [
+      "3.2.3 Bộ quy tắc phân loại giao dịch (`rules.py`) và kiểm tra chéo (`quality.py`)",
+      37
+    ],
+    [
+      "3.2.4 Thuật toán khử tin đăng lại bằng mã băm toàn văn chuẩn hóa",
+      38
+    ],
+    [
+      "3.2.5 Thống kê mô tả toàn diện (EDA) trên tập nghiên cứu sạch 133.779 tin",
+      38
+    ],
+    [
+      "3.2.6 Phân chia tập dữ liệu theo dòng thời gian",
+      39
+    ],
+    [
+      "3.3 Kiểm chứng chất lượng mẫu độc lập qua 5 đợt (Review v1 – v5)",
+      40
+    ],
+    [
+      "3.3.1 Phương pháp luận kiểm chứng mẫu và tiêu chuẩn 4 tiêu chí",
+      40
+    ],
+    [
+      "3.3.2 Kết quả kiểm chứng mẫu qua 5 đợt phát triển",
+      41
+    ],
+    [
+      "3.3.3 Quy tắc cách ly 100% các ID review khỏi thực nghiệm",
+      41
+    ],
+    [
+      "3.4 Huấn luyện và thẩm định mô hình học máy với Spark MLlib",
+      41
+    ],
+    [
+      "3.4.1 Xây dựng VectorAssembler và tiền xử lý đặc trưng",
+      41
+    ],
+    [
+      "3.4.2 Huấn luyện và lựa chọn mô hình trên tập Validation",
+      43
+    ],
+    [
+      "3.4.3 Đánh giá toàn diện trên tập Kiểm thử độc lập (Test Set)",
+      44
+    ],
+    [
+      "3.4.4 Phân tích sai số mô hình Nhà riêng",
+      45
+    ],
+    [
+      "3.4.5 Phân tích sai số mô hình Căn hộ chung cư",
+      47
+    ],
+    [
+      "3.5 Triển khai ứng dụng Web phục vụ người dùng (UI/UX V5)",
+      48
+    ],
+    [
+      "3.5.1 Dịch vụ phục vụ mô hình trực tuyến (FastAPI Backend)",
+      48
+    ],
+    [
+      "3.5.2 Kiến trúc triển khai Local/LAN",
+      50
+    ],
+    [
+      "3.5.3 Phân hệ 1: Tổng quan thị trường bất động sản",
+      51
+    ],
+    [
+      "3.5.4 Phân hệ 2: Khám phá khu vực hợp nhất & Khay so sánh",
+      53
+    ],
+    [
+      "3.5.5 Phân hệ 3: Kế hoạch mua nhà theo 3 kịch bản tài chính",
+      55
+    ],
+    [
+      "3.5.6 Phân hệ 4: Ước tính giá rao bán nhà ở và so sánh hai căn (A/B)",
+      58
+    ],
+    [
+      "3.5.7 Phân hệ 5: Khám phá độ chính xác mô hình",
+      60
+    ],
+    [
+      "3.5.8 Phân hệ liên kết phụ: Dữ liệu & Phương pháp",
+      62
+    ],
+    [
+      "3.6 Kiểm thử tự động và đảm bảo chất lượng hệ thống",
+      64
+    ],
+    [
+      "CHƯƠNG 4. KẾT LUẬN VÀ ĐỊNH HƯỚNG PHÁT TRIỂN",
+      65
+    ],
+    [
+      "4.1 Các kết quả chính đạt được",
+      65
+    ],
+    [
+      "4.2 Bài học kinh nghiệm của sinh viên",
+      66
+    ],
+    [
+      "4.3 Hạn chế của đề tài",
+      67
+    ],
+    [
+      "4.4 Định hướng phát triển trong tương lai",
+      67
+    ],
+    [
+      "TÀI LIỆU THAM KHẢO",
+      69
+    ],
+    [
+      "PHỤ LỤC",
+      72
+    ],
+    [
+      "Phụ lục A: Cấu trúc mã nguồn và hướng dẫn chạy hệ thống",
+      72
+    ],
+    [
+      "A.1 Cây thư mục mã nguồn hoàn chỉnh của dự án",
+      72
+    ],
+    [
+      "A.2 Hướng dẫn cài đặt và khởi động nhanh trên Windows",
+      72
+    ],
+    [
+      "Phụ lục B: Toàn văn mã nguồn bộ adapter Java `ProjectLocalFileSystem.java`",
+      73
+    ],
+    [
+      "Phụ lục C: Bảng kết quả sai số chi tiết theo 22 quận/huyện trên tập Test",
+      73
+    ],
+    [
+      "Phụ lục D: Bảng nhật ký kiểm chứng mẫu chất lượng dữ liệu 5 đợt (Review Audit Log)",
+      74
+    ]
+  ],
+  "figures": [
+    [
+      "Hình 3.1. Kiến trúc tổng thể hệ thống hai pha: Xử lý ngoại tuyến và Phục vụ trực tuyến",
+      33
+    ],
+    [
+      "Hình 3.2. Sơ đồ luồng dữ liệu PySpark ETL và các tầng lưu trữ dữ liệu Parquet",
+      36
+    ],
+    [
+      "Hình 3.3. Cây quyết định phân loại giao dịch và kiểm tra chéo ngữ nghĩa đa trường",
+      37
+    ],
+    [
+      "Hình 3.4. Trục thời gian phân chia tập dữ liệu huấn luyện, hiệu chỉnh và kiểm thử",
+      40
+    ],
+    [
+      "Hình 3.5. Kiến trúc Pipeline học máy tiền xử lý và mô hình hồi quy Spark MLlib",
+      42
+    ],
+    [
+      "Hình 3.6. Biểu đồ so sánh sai số MAE giữa mô hình Baseline và các thuật toán học máy trên tập Test",
+      45
+    ],
+    [
+      "Hình 3.7. Đồ thị phân tán giữa giá rao thật và giá dự đoán của mô hình Nhà riêng",
+      46
+    ],
+    [
+      "Hình 3.8. Đồ thị phân tán giữa giá rao thật và giá dự đoán của mô hình Căn hộ chung cư",
+      47
+    ],
+    [
+      "Hình 3.9. Sơ đồ trình tự suy luận giá bất động sản trong thời gian thực qua FastAPI",
+      48
+    ],
+    [
+      "Hình 3.10. Sơ đồ kiến trúc triển khai ứng dụng trên môi trường mạng nội bộ Windows Local/LAN",
+      50
+    ],
+    [
+      "Hình 3.11. Giao diện Tổng quan thị trường bất động sản TP.HCM và bộ lọc dữ liệu",
+      52
+    ],
+    [
+      "Hình 3.12. Giao diện Khám phá khu vực hợp nhất: Bản đồ phân vị đơn giá và Danh sách khu vực",
+      54
+    ],
+    [
+      "Hình 3.13. Luồng dữ liệu tính toán và mô phỏng của phân hệ Kế hoạch mua nhà",
+      55
+    ],
+    [
+      "Hình 3.14. Giao diện Kế hoạch mua nhà theo 3 kịch bản tài chính và biểu đồ tích lũy",
+      58
+    ],
+    [
+      "Hình 3.15. Giao diện Ước tính giá rao bán nhà ở và so sánh đối chiếu hai căn nhà",
+      59
+    ],
+    [
+      "Hình 3.16. Giao diện Khám phá độ chính xác mô hình và phân tích sai số thực nghiệm",
+      62
+    ],
+    [
+      "Hình 3.17. Giao diện Dữ liệu & Phương pháp: Minh họa kiểm tra tin bằng Spark regex thực tế",
+      63
+    ]
+  ],
+  "tables": [
+    [
+      "Bảng 1.3. Bảng đối chiếu mục tiêu nghiên cứu và chỉ số đo lường hiệu quả (KPIs)",
+      14
+    ],
+    [
+      "Bảng 3.2. Cấu trúc Schema 19 trường dữ liệu của bộ dữ liệu gốc `oceanNG`",
+      35
+    ],
+    [
+      "Bảng 3.1. Thống kê số lượng bản ghi qua các giai đoạn lọc PySpark ETL",
+      36
+    ],
+    [
+      "Bảng 3.4. Bảng tổng hợp các mẫu biểu thức chính quy (Regex Rules) phân loại tin đăng",
+      38
+    ],
+    [
+      "Bảng 3.3. Thống kê mô tả toàn diện (EDA) số lượng tin, đơn giá và diện tích 22 quận/huyện TP.HCM",
+      39
+    ],
+    [
+      "Bảng 3.5. Phân bổ dữ liệu tập nghiên cứu theo các mốc thời gian xuất bản tin",
+      40
+    ],
+    [
+      "Bảng 3.6. Bảng kết quả kiểm chứng mẫu chất lượng dữ liệu qua 5 đợt (Review v1 – v5)",
+      41
+    ],
+    [
+      "Bảng 3.7. Danh mục biến đặc trưng đưa vào Pipeline hồi quy Spark MLlib",
+      42
+    ],
+    [
+      "Bảng 3.8. Bảng so sánh 9 Pipeline và Baseline trên tập Validation để chọn mô hình",
+      43
+    ],
+    [
+      "Bảng 3.9. Kết quả đánh giá mô hình đã chọn trên tập Test độc lập (Khóa kết quả)",
+      44
+    ],
+    [
+      "Bảng 3.10. Phân tích sai số mô hình Nhà riêng theo các phân khúc giá trên tập Test",
+      46
+    ],
+    [
+      "Bảng 3.11. Phân tích sai số mô hình Căn hộ chung cư theo các phân khúc giá trên tập Test",
+      48
+    ],
+    [
+      "Bảng 3.12. Bảng đặc tả các Endpoint của dịch vụ API backend FastAPI",
+      49
+    ],
+    [
+      "Bảng 3.13. Bảng tổng hợp kết quả kiểm thử tự động toàn diện hệ thống (API và Toán tài chính)",
+      64
+    ]
+  ]
+}
